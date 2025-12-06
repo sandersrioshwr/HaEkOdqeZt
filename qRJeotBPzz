@@ -1,0 +1,15 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+random_number = generate_random_number()
+
+if random_number < 50:
+    print("The random number is less than 50.")
+elif random_number == 50:
+    print("The random number is equal to 50.")
+else:
+    print("The random number is greater than 50.")
+```
